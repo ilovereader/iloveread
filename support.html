@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support — iLoveRead</title>
+  <style>
+    :root {
+      --bg: #f7f6f2;
+      --card: #ffffff;
+      --text: #1f2421;
+      --muted: #5c6662;
+      --accent: #2d6a6a;
+      --border: #e4e2da;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141716;
+        --card: #1d2220;
+        --text: #eef1ef;
+        --muted: #9faaa5;
+        --accent: #5aa3a3;
+        --border: #2c3330;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0; font-size: 1.75rem; color: var(--accent); }
+    h2 { margin-top: 24px; font-size: 1.15rem; color: var(--text); }
+    p, li { color: var(--text); font-size: 0.98rem; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 14px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .contact-box {
+      background: rgba(45, 106, 106, 0.08);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 18px 0;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .hidden { display: none; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1 id="page-title">iLoveRead Support</h1>
+        <div class="meta" id="page-meta">Bilingual E-Book Reader &amp; Offline Audio</div>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button id="btn-sk" onclick="setLang('sk')">SK</button>
+      </div>
+    </header>
+
+    <section id="content-en">
+      <p>Need help with <strong>iLoveRead</strong>, have a question about subscriptions, or want to report a bug? We are happy to help.</p>
+
+      <div class="contact-box">
+        <strong>Contact Email:</strong> <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a><br>
+        <span class="meta">Please include your iOS version and a brief description of the issue.</span>
+      </div>
+
+      <h2>Frequently Asked Questions</h2>
+      <ul>
+        <li><strong>Supported formats:</strong> EPUB, PDF, MOBI, AZW3, DOCX, RTF, HTML, Markdown, TXT, and web articles.</li>
+        <li><strong>How do I restore my Premium subscription?</strong> Open <em>App Settings → Subscription &amp; Plan → Restore Purchases</em>.</li>
+        <li><strong>How do I cancel or manage my subscription?</strong> Open <em>App Settings → Subscription &amp; Plan → Manage Subscription</em>, or manage it in iOS <em>Settings → Apple Account → Subscriptions</em>.</li>
+        <li><strong>Offline translations:</strong> Download built-in Apple languages or optional offline community packs in <em>App Settings → Translation &amp; Offline Packs</em>.</li>
+      </ul>
+    </section>
+
+    <section id="content-sk" class="hidden">
+      <p>Potrebujete pomoc s aplikáciou <strong>iLoveRead</strong>, máte otázku k predplatnému alebo chcete nahlásiť chybu? Radi vám pomôžeme.</p>
+
+      <div class="contact-box">
+        <strong>Kontaktný e-mail:</strong> <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a><br>
+        <span class="meta">Uveďte prosím verziu iOS a stručný popis problému.</span>
+      </div>
+
+      <h2>Časté otázky</h2>
+      <ul>
+        <li><strong>Podporované formáty:</strong> EPUB, PDF, MOBI, AZW3, DOCX, RTF, HTML, Markdown, TXT a webové články.</li>
+        <li><strong>Ako obnovím predplatné Premium?</strong> Otvorte <em>Nastavenia aplikácie → Predplatné a plán → Obnoviť nákupy</em>.</li>
+        <li><strong>Ako zruším alebo spravujem predplatné?</strong> Otvorte <em>Nastavenia aplikácie → Predplatné a plán → Spravovať predplatné</em> alebo v iOS <em>Nastavenia → Apple účet → Predplatné</em>.</li>
+        <li><strong>Offline preklady:</strong> Stiahnite si Apple jazyky alebo voliteľné offline balíky v <em>Nastavenia aplikácie → Preklad a offline balíky</em>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>© 2026 iLoveRead</span>
+      <span><a href="privacy.html">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a></span>
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isSk = lang === 'sk';
+      document.getElementById('content-en').classList.toggle('hidden', isSk);
+      document.getElementById('content-sk').classList.toggle('hidden', !isSk);
+      document.getElementById('btn-en').classList.toggle('active', !isSk);
+      document.getElementById('btn-sk').classList.toggle('active', isSk);
+      document.getElementById('page-title').textContent = isSk ? 'Podpora iLoveRead' : 'iLoveRead Support';
+      document.getElementById('page-meta').textContent = isSk
+        ? 'Bilingválna čítačka e-kníh a offline audio'
+        : 'Bilingual E-Book Reader & Offline Audio';
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
